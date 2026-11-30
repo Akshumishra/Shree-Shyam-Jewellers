@@ -1,0 +1,15 @@
+# Netlify settings: the website is the folder itself (no build step);
+# the email function lives in netlify/functions/.
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Don't publish the original Instagram screenshots or helper files
+[[redirects]]
+  from = "/images/*"
+  to = "/404.html"
+  status = 404
+  force = true

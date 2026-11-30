@@ -1,0 +1,16 @@
+VIDEO SLOTS — put your MP4 files in this folder.
+
+1) HOME PAGE HERO VIDEO
+   - File: hero.mp4  (landscape 16:9, 10–20 seconds, under 8 MB, no sound needed)
+   - Optional phone version: hero-mobile.mp4 (vertical 9:16)
+   - Then open assets/js/config.js and set:
+        heroVideo: "assets/videos/hero.mp4",
+        heroVideoMobile: "assets/videos/hero-mobile.mp4",
+
+2) REELS SECTION (home page)
+   - Vertical 9:16 MP4s, under 10 MB each, e.g. reel-bridal.mp4
+   - Open assets/js/products.js, scroll to REELS, and fill "video":
+        { title: "Bridal Collection 2026", ..., video: "assets/videos/reel-bridal.mp4", ... }
+
+Tip: to shrink a video for free, use https://handbrake.fr (preset "Social 25 MB" or lower quality),
+or download your own Reel from Instagram (Instagram app → your reel → ⋯ → Download).

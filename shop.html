@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wholesale Catalogue: Imitation Jewellery Sets | Shree Shyam Jewellers</title>
+  <meta name="description" content="Wholesale catalogue of American Diamond necklace sets: bridal, festive, party and daily wear. Wholesale price on request, custom designs on 100+ pieces, delivery all over India.">
+  <meta name="theme-color" content="#3d0a17">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wholesale Catalogue — Shree Shyam Jewellers">
+  <meta property="og:description" content="Wholesale necklace sets for shops, boutiques and resellers. Custom designs on 100+ pieces.">
+  <meta property="og:image" content="https://shreeshyamjewellers.com/assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div data-mandala="page-hero__mandala"></div>
+    <div class="wrap">
+      <span class="kicker">थोक संग्रह</span>
+      <h1 id="shop-title">Wholesale Catalogue</h1>
+      <p id="shop-sub">Necklace sets with matching earrings for shops, boutiques and resellers. Wholesale price on request · Delivery all over India.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap shop-layout">
+      <!-- Filters: sidebar on desktop, bottom sheet on mobile -->
+      <div class="filters" id="filters" aria-hidden="false">
+        <div class="filters__backdrop" data-close-filters></div>
+        <div class="filters__panel" role="dialog" aria-label="Filters">
+          <div class="filters__grip"></div>
+          <div class="filters__head"><h2>Filters</h2>
+            <span style="display:flex;align-items:center;gap:.6rem">
+              <button class="link-arrow" id="clear-filters" type="button" style="font-size:.9rem">Clear all</button>
+              <button class="icon-btn filters__close" data-close-filters aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </span>
+          </div>
+          <form id="filter-form">
+            <div class="filter-group"><h3>STYLE</h3><div data-filter="category"></div></div>
+            <div class="filter-group"><h3>OCCASION</h3><div data-filter="occasion"></div></div>
+            <div class="filter-group"><h3>COLOUR / STONE</h3><div data-filter="colour"></div></div>
+            <div class="filter-group"><h3>PRICE</h3><div data-filter="price"></div></div>
+            <div class="filter-group"><h3>COLLECTION</h3><div data-filter="badge"></div></div>
+          </form>
+          <div class="filters__apply"><button class="btn btn-outline" type="button" id="clear-filters-2">Clear</button><button class="btn btn-maroon" type="button" data-close-filters id="apply-filters">Show results</button></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="callout-100 mb-2"><span class="callout-100__num">100+<small>PCS</small></span><div><strong>Custom designs on 100+ pieces per design</strong><span>Don't see exactly what you need? Share any design and we'll make it in bulk. <a href="custom-design.html">Custom design enquiry →</a></span></div></div>
+        <div class="shop-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label for="shop-q" class="sr-only">Search the collection</label>
+          <input type="search" id="shop-q" placeholder="Search by name, colour or occasion…" autocomplete="off">
+        </div>
+        <div class="shop-toolbar">
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+          <div class="shop-toolbar__right">
+            <button class="btn btn-outline btn-sm filter-toggle" id="open-filters" type="button" aria-controls="filters">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span id="filter-n"></span></button>
+            <label for="sort" class="sr-only">Sort by</label>
+            <select id="sort">
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Newest first</option>
+              <option value="bestseller">Bestsellers first</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+            </select>
+          </div>
+        </div>
+        <div class="active-filters" id="active-filters"></div>
+        <div class="product-grid" id="grid"></div>
+        <div class="empty-state" id="empty" hidden>
+          <h3>No designs match… yet!</h3>
+          <p class="muted">Try removing a filter, or share the design you need. On orders of 100+ pieces we can make it for you.</p>
+          <div class="flex-cta" style="justify-content:center"><button class="btn btn-outline" id="empty-clear" type="button">Clear filters</button><a href="custom-design.html" class="btn btn-gold">✦ Custom design (100+ pcs)</a></div>
+        </div>
+        <div class="card-plain center mt-3" data-reveal>
+          <span class="kicker">थोक पूछताछ</span>
+          <h3>Ready to stock up?</h3>
+          <p class="muted">Shortlist designs with ♡ and send the whole list in one message, or tell us what you need. Buying for yourself? See our <a href="limited-edition.html" style="text-decoration:underline">Limited Edition</a>.</p>
+          <div class="flex-cta" style="justify-content:center"><a href="wholesale.html#enquiry" class="btn btn-gold">✦ Wholesale Enquiry</a><a class="btn btn-wa" data-wa="Hi Shree Shyam Jewellers! 🙏 Please share your wholesale catalogue and prices.">Get prices on WhatsApp</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>

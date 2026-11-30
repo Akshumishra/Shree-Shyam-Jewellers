@@ -1,0 +1,5 @@
+node_modules/
+.env
+.netlify/
+# original Instagram screenshots (show other people's names/photos) — keep off GitHub
+images/
