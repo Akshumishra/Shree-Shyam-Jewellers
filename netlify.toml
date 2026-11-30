@@ -3,6 +3,11 @@
 [build]
   publish = "."
 
+# These are public values (your contact email is shown on the website), not secrets.
+# Netlify still scans for the real secrets: SMTP_USERNAME and SMTP_PASSWORD.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "SMTP_SERVER,SMTP_PORT,EMAILS_TO,EMAILS_FROM"
+
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"

@@ -414,7 +414,7 @@ never in the website files, which anyone can read.
 2. **Allow Netlify to connect:** Brevo → profile menu → **Security → Authorised IPs** → **deactivate** IP blocking.
    (Brevo currently rejects logins from unknown IPs with "Unauthorized IP address", and Netlify's servers change IPs.)
 3. **Verify the sender:** Brevo → **Senders, Domains & Dedicated IPs → Senders** → make sure the `EMAILS_FROM` address
-   (akshitamishra421@gmail.com) is verified. Better still, use an address on your own domain once you have one.
+is verified. Better still, use an address on your own domain once you have one.
 4. **Deploy on Netlify from GitHub** (the function needs this; *drag-and-drop deploys do not run functions*):
    push the WEBSITE folder to your GitHub repo → Netlify → **Add new site → Import from Git** → pick the repo →
    build command: *(leave empty)*, publish directory: `.` → Deploy.
